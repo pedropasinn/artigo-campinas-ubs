@@ -1,0 +1,6 @@
+# Dados brutos e derivados pesados: baixar das fontes públicas (ver README)
+dados/raw/
+dados/cnes_2025/
+analise-v2/dados/
+analise-v2/.venv/
+__pycache__/
