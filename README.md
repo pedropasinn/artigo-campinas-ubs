@@ -51,3 +51,13 @@ cd ../artigo && typst compile artigo.typ
 | `dados/raw/pns/sidra_7575_plano_medico_renda.json` | PNS 2019, SIDRA tabela 7575 |
 | `dados/raw/sih/RDSP23*.dbc`, `RDSP24*.dbc` | SIH/SUS, FTP do DATASUS |
 | (baixado pelo `osmnx`) | OpenStreetMap |
+
+## Licença
+
+- **Código** (`analise-v2/*.py`): [MIT](LICENSE).
+- **Texto, figuras e resultados** (`artigo/`, `analise-v2/resultados/`): [CC BY 4.0](artigo/LICENSE.md). Pode ser reutilizado com crédito ao autor.
+- **Dados de terceiros** (IBGE, CNES, ANS, DATASUS, IPEA, OpenStreetMap): seguem as condições de cada fonte; o OpenStreetMap é ODbL.
+
+## Como citar
+
+Pasin, P. H. G. (2026). *A linha reta engana: distância pela rede, disponibilidade de equipes e desigualdade no acesso às Unidades Básicas de Saúde de Campinas-SP*. Versão revisada. https://github.com/pedropasinn/artigo-campinas-ubs
